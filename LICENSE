@@ -1,0 +1,13 @@
+Copyright (c) 2026 Sweep. All rights reserved.
+
+The smart contract source code in this repository (SweepToken, SweepLedger and
+SweepVault) is marked "SPDX-License-Identifier: UNLICENSED". It is published for
+transparency and source-code verification purposes only.
+
+No license is granted to copy, modify, distribute, sublicense, or use this
+software, in whole or in part, except as permitted by applicable law or with
+the prior written permission of Sweep.
+
+Third-party components keep their own licenses:
+- OpenZeppelin Contracts: MIT License
+- forge-std: MIT / Apache-2.0 License

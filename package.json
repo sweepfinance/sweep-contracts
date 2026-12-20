@@ -1,0 +1,19 @@
+{
+  "name": "sweep-contracts",
+  "private": true,
+  "description": "SweepLedger and SweepVault: the BSC on-chain ledger of Sweep game activity",
+  "scripts": {
+    "build": "forge build",
+    "test": "forge test",
+    "test:ci": "FOUNDRY_PROFILE=ci forge test",
+    "fmt": "forge fmt",
+    "lint": "forge fmt --check && forge lint",
+    "coverage": "forge coverage --report summary",
+    "gas": "forge test --gas-report",
+    "abi": "forge build && node scripts/export-abi.mjs",
+    "deploy:local": "forge script script/DeployLocal.s.sol --rpc-url http://127.0.0.1:8545 --broadcast --private-key 0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "5.6.1"
+  }
+}
