@@ -1,0 +1,12 @@
+{
+  "recommendations": [
+    "anthropic.claude-code",
+    "NomicFoundation.hardhat-solidity",
+    "tintinweb.solidity-visual-auditor",
+    "tamasfe.even-better-toml",
+    "usernamehw.errorlens",
+    "eamodio.gitlens",
+    "ryanluker.vscode-coverage-gutters"
+  ],
+  "unwantedRecommendations": ["JuanBlanco.solidity"]
+}

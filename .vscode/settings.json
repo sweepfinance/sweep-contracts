@@ -1,0 +1,34 @@
+{
+  "solidity.formatter": "forge",
+  "[solidity]": {
+    "editor.defaultFormatter": "NomicFoundation.hardhat-solidity",
+    "editor.formatOnSave": true,
+    "editor.rulers": [120],
+    "editor.tabSize": 4
+  },
+  "[toml]": {
+    "editor.defaultFormatter": "tamasfe.even-better-toml"
+  },
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": "active",
+  "editor.stickyScroll.enabled": true,
+  "editor.inlayHints.enabled": "on",
+  "editor.minimap.enabled": false,
+  "editor.wordWrap": "off",
+  "files.exclude": {
+    "out": true,
+    "cache": true,
+    "node_modules": true
+  },
+  "search.exclude": {
+    "lib": true,
+    "out": true,
+    "cache": true,
+    "node_modules": true
+  },
+  "coverage-gutters.coverageFileNames": ["lcov.info"],
+  "solidity-va.hover": true,
+  "solidity-va.deco.statevars": true,
+  "solidity-va.deco.arguments": true,
+  "solidity-va.deco.warn.reserved": true
+}
